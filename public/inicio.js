@@ -63,7 +63,7 @@ function abrir(){
     '</div>'+
     '<h4 class="ini-cap">Arcade y mascotas</h4>'+
     '<div class="ini-grid">'+
-      tarjeta("autos","autos","Turbo Neón","Carreras de autos en 3D: seis circuitos con paisaje propio, siete rivales, nitro, derrapes y un garaje para pintar y mejorar tu auto. Contrarreloj contra tu fantasma.","6 circuitos · circuito del día","ini-autos")+
+      tarjeta("autos","autos","Turbo Neón","Carreras de autos en 3D retro: doce circuitos con paisaje propio, siete rivales, nitro, derrapes y un garaje para pintar y mejorar tu auto. Contrarreloj contra tu fantasma.","6 circuitos · circuito del día","ini-autos")+
       tarjeta("rescate","rescate","Rescate Peludo","Recorre laberintos para rescatar mascotas sin que te vean los atrapabots. Luego viven en tu jardín: dales de comer, juega y decóralo.","Laberintos infinitos · jardín","ini-rescate")+
     '</div>'+
     '<h4 class="ini-cap">Juegos de lógica</h4>'+

@@ -607,7 +607,7 @@ GUIAS.bloques=[
  a:function(){return ico("🌅");}}
 ];
 GUIAS.autos=[
-{t:"Turbo Neón",d:"Carreras arcade en 3D retro: seis circuitos con su paisaje (costa, ciudad neón, cañón, nieve, volcán y galaxia), siete rivales, nitro y derrapes. Sin vidas, sin anuncios ni compras: chocar solo te frena un poco.",
+{t:"Turbo Neón",d:"Carreras arcade en 3D retro con autos low-poly: doce circuitos con su paisaje (costa, ciudad neón, cañón, nieve, volcán, galaxia, ruta synthwave, selva, ciudad con lluvia, valle otoñal, aurora polar y túnel de neón), siete rivales, nitro y derrapes. Sin vidas, sin anuncios ni compras: chocar solo te frena un poco.",
  a:function(){return ico("🏎️");}},
 {t:"Cómo se conduce",d:"",
  a:function(){return pasos([["Acelera y gira","En el teléfono, los botones de abajo: ◀ ▶ a la izquierda; ▲ acelerar, ▼ frenar y 🔥 nitro a la derecha. Si lo prefieres, en Ajustes puedes girar inclinando el teléfono o activar la aceleración automática."],
@@ -619,7 +619,7 @@ GUIAS.autos=[
    ["⏱️ Contrarreloj","Corres solo contra tu fantasma: el auto azul transparente repite tu mejor vuelta."],
    ["📅 Circuito del día","Uno nuevo cada día, igual para todo el mundo. Comparte tu tiempo."],
    ["🧒 Para peques","En Ajustes: dificultad Paseo (rivales tranquilos), asistencia para no salirse y aceleración automática."]]);}},
-{t:"Garaje",d:"Con las monedas compras autos (cada uno con su velocidad, aceleración y manejo), pinturas, luces de neón y mejoras de motor, nitro y agarre. Tu progreso queda en el teléfono y, si inicias sesión, también en tu cuenta.",
+{t:"Garaje",d:"Nueve autos en 3D (del Mini al Fórmula Neón) que giras con el dedo para verlos por todos lados. Con las monedas compras autos (cada uno con su velocidad, aceleración y manejo), pinturas, luces de neón y mejoras de motor, nitro y agarre. Tu progreso queda en el teléfono y, si inicias sesión, también en tu cuenta.",
  a:function(){return ico("🔧");}}
 ];
 GUIAS.rescate=[
