@@ -682,6 +682,18 @@ CREATE TABLE IF NOT EXISTS bloques_prog (user_id TEXT PRIMARY KEY, data TEXT NOT
 Sin ellas el juego funciona entero en el teléfono; solo el ranking del día y el
 guardado en la cuenta avisan de que faltan. Ver [BLOQUES.md](BLOQUES.md).
 
+### Añadir la tabla de progreso de Turbo Neón y Rescate Peludo
+
+Los dos juegos guardan en el teléfono y, con sesión iniciada, una copia en la cuenta.
+Pega esto en la consola de D1 (también está en `instalar.sql`):
+
+```sql
+CREATE TABLE IF NOT EXISTS juego_prog (user_id TEXT NOT NULL, juego TEXT NOT NULL, data TEXT NOT NULL, updated_at INTEGER NOT NULL, PRIMARY KEY (user_id, juego));
+```
+
+Sin ella los juegos funcionan igual; solo no se copia el progreso a la cuenta.
+Ver [AUTOS.md](AUTOS.md) y [RESCATE.md](RESCATE.md).
+
 ### Añadir las tablas de Ciudad Saber
 
 El constructor de ciudades **Ciudad Saber** guarda los mundos (el abierto y los desafíos de

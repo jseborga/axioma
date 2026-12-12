@@ -18,6 +18,7 @@
      /api/salas/*                 → salas de juego en vivo (Durable Object), en sala.js
      /api/granja/*               → Granja Express: la granja del día y su ranking, en granja.js
      /api/bloques/*              → Puertas de Color: reto del día, ranking y progreso, en bloques.js
+     /api/progreso/(autos|rescate) → progreso en la cuenta de Turbo Neón y Rescate Peludo, en progreso.js
      /api/ciudad/*               → Ciudad Saber: mundos, vecinos, guardado comprobado y desafíos de curso, en ciudad.js
      /api/acceso, /api/grupos/*, /api/actividad, /api/admin/perfiles → perfiles, grupos de amigos y partidas, en perfiles.js
    Variables de entorno: GOOGLE_CLIENT_ID, SESSION_SECRET y las de ajustes.js. Binding D1: DB.
@@ -38,6 +39,7 @@ import { handleSalas } from "./sala.js";
 import { handlePerfiles } from "./perfiles.js";
 import { handleGranja } from "./granja.js";
 import { handleBloques } from "./bloques.js";
+import { handleProgreso } from "./progreso.js";
 import { handleCiudad } from "./ciudad.js";
 import { handleMate } from "./mate.js";
 
@@ -86,6 +88,8 @@ export async function handleApi(req,env,url){
       return await handleMate(req,env,url,path,{json:json,user:await currentUser(req,env)});
     if(/^\/bloques\//.test(path))
       return await handleBloques(req,env,url,path,{json:json,dayNumber:dayNumber,user:await currentUser(req,env)});
+    if(/^\/progreso\//.test(path))
+      return await handleProgreso(req,env,url,path,{json:json,user:await currentUser(req,env)});
     if(/^\/granja\//.test(path))
       return await handleGranja(req,env,url,path,{json:json,dayNumber:dayNumber,user:await currentUser(req,env)});
     if(/^\/(acceso|grupos|actividad)(\/|$)/.test(path)||path==="/admin/perfiles")

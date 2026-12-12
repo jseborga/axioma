@@ -24,6 +24,8 @@ var ICONO={
   rapido:'<svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg>',
   juegos:'<svg viewBox="0 0 24 24"><path d="M7 6h10a5 5 0 0 1 4.9 6l-.9 4.4a2.7 2.7 0 0 1-4.6 1.3L14.2 15H9.8l-2.2 2.7a2.7 2.7 0 0 1-4.6-1.3L2.1 12A5 5 0 0 1 7 6zm0 3v1.5H5.5V12H7v1.5h1.5V12H10v-1.5H8.5V9H7zm9.5 0a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zm-2 2.4a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z"/></svg>',
   bloques:'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2" opacity=".55"/><rect x="3" y="13" width="8" height="8" rx="2" opacity=".55"/><path d="M14 13h6a1 1 0 0 1 1 1v7h-3v-4h-4z"/></svg>',
+  autos:'<svg viewBox="0 0 24 24"><path d="M5 11l1.6-4.2A2 2 0 0 1 8.5 5.5h7a2 2 0 0 1 1.9 1.3L19 11a2 2 0 0 1 2 2v4h-2v1.5a1.5 1.5 0 0 1-3 0V17H8v1.5a1.5 1.5 0 0 1-3 0V17H3v-4a2 2 0 0 1 2-2zm2.2 0h9.6l-1.2-3.4H8.4L7.2 11zM6.5 15a1.3 1.3 0 1 0 0-2.6 1.3 1.3 0 0 0 0 2.6zm11 0a1.3 1.3 0 1 0 0-2.6 1.3 1.3 0 0 0 0 2.6z"/></svg>',
+  rescate:'<svg viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="5" ry="4.2"/><ellipse cx="5.5" cy="10.5" rx="2.2" ry="2.8"/><ellipse cx="18.5" cy="10.5" rx="2.2" ry="2.8"/><ellipse cx="9" cy="6" rx="2.1" ry="2.7"/><ellipse cx="15" cy="6" rx="2.1" ry="2.7"/></svg>',
   granja:'<svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9h-6v-5H9v5H3v-9z"/><path d="M10 9h4v3h-4z" opacity=".55"/></svg>',
   ciudad:'<svg viewBox="0 0 24 24"><path d="M3 21V10l5-3v14z"/><path d="M9 21V4h7v17z" opacity=".75"/><path d="M17 21v-9h4v9z" opacity=".55"/></svg>',
   grupo:'<svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.2"/><circle cx="5" cy="9.5" r="2.4" opacity=".55"/><circle cx="19" cy="9.5" r="2.4" opacity=".55"/><path d="M6 20c0-3.3 2.7-6 6-6s6 2.7 6 6H6z"/><path d="M1 19.5c0-2.4 1.8-4.3 4-4.3.6 0 1.1.1 1.6.3A7.6 7.6 0 0 0 4.9 19.5H1zm22 0h-3.9a7.6 7.6 0 0 0-1.7-4c.5-.2 1-.3 1.6-.3 2.2 0 4 1.9 4 4.3z" opacity=".55"/></svg>',
@@ -58,6 +60,11 @@ function abrir(){
       tarjeta("ingles","ingles","Inglés para niñas y niños","Un curso desde cero con juegos y colores: palabras con dibujos y sonido, frases, escuchar y hablar. Lecciones cortas en un camino, estrellas y repaso de lo que cuesta.","30 unidades · con voz y micrófono","grande")+
       tarjeta("ciencias","ciencias","Ciencias: naturales, física y química","De inicial a secundaria: ideas clave, juegos, diagramas, cálculos de física y química, laboratorios interactivos y experimentos para hacer en casa.","5 niveles · 30 unidades","grande")+
       '<button type="button" class="ini-card grande ini-lumina" data-modo="lumina"><img src="lumina/lila.jpg" alt="" class="ini-lila"><span class="ini-txt"><b>LuminaPets: El Valle de las Criaturas Mágicas</b><small>Para 4 a 9 años: cuida a Lila, la gatita mágica, aprendiendo. Cocina pociones contando, consigue espuma leyendo y gemas con ciencias e inglés. Huevos sorpresa, misiones reales con PIN familiar y modo noche.</small><em>Sin anuncios ni compras</em></span></button>'+
+    '</div>'+
+    '<h4 class="ini-cap">Arcade y mascotas</h4>'+
+    '<div class="ini-grid">'+
+      tarjeta("autos","autos","Turbo Neón","Carreras de autos en 3D: seis circuitos con paisaje propio, siete rivales, nitro, derrapes y un garaje para pintar y mejorar tu auto. Contrarreloj contra tu fantasma.","6 circuitos · circuito del día","ini-autos")+
+      tarjeta("rescate","rescate","Rescate Peludo","Recorre laberintos para rescatar mascotas sin que te vean los atrapabots. Luego viven en tu jardín: dales de comer, juega y decóralo.","Laberintos infinitos · jardín","ini-rescate")+
     '</div>'+
     '<h4 class="ini-cap">Juegos de lógica</h4>'+
     '<div class="ini-grid">'+

@@ -775,6 +775,17 @@ CREATE TABLE IF NOT EXISTS bloques_prog (
 );
 
 -- ============================================================
+-- Turbo Neón y Rescate Peludo: progreso guardado en la cuenta
+-- ============================================================
+CREATE TABLE IF NOT EXISTS juego_prog (
+  user_id    TEXT NOT NULL,
+  juego      TEXT NOT NULL,
+  data       TEXT NOT NULL,
+  updated_at INTEGER NOT NULL,
+  PRIMARY KEY (user_id, juego)
+);
+
+-- ============================================================
 -- The Final Test · Ciudad Saber: ciudades en mundos infinitos
 -- ============================================================
 -- Un mundo es una semilla de terreno donde cada persona tiene su ciudad en una

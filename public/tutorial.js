@@ -606,6 +606,40 @@ GUIAS.bloques=[
 {t:"Reto del día",d:"El mismo tablero para todo el mundo, con todas las mecánicas mezcladas. Gana quien lo resuelve con menos jugadas (y, si empatan, en menos tiempo). Se juega sin pistas para que sea justo; el servidor repite tus jugadas para comprobarlas. Suma racha de días seguidos y comparte tu resultado.",
  a:function(){return ico("🌅");}}
 ];
+GUIAS.autos=[
+{t:"Turbo Neón",d:"Carreras arcade en 3D retro: seis circuitos con su paisaje (costa, ciudad neón, cañón, nieve, volcán y galaxia), siete rivales, nitro y derrapes. Sin vidas, sin anuncios ni compras: chocar solo te frena un poco.",
+ a:function(){return ico("🏎️");}},
+{t:"Cómo se conduce",d:"",
+ a:function(){return pasos([["Acelera y gira","En el teléfono, los botones de abajo: ◀ ▶ a la izquierda; ▲ acelerar, ▼ frenar y 🔥 nitro a la derecha. Si lo prefieres, en Ajustes puedes girar inclinando el teléfono o activar la aceleración automática."],
+   ["Teclado","Flechas o W A S D para conducir, Espacio o Mayúsculas para el nitro y P para pausar."],
+   ["Nitro","La barra se llena derrapando en las curvas, yendo pegado detrás de otro auto (rebufo) y pasando por las bolas azules con «N» de la pista. Úsalo en las rectas."],
+   ["Fuera de la pista","El césped y la arena frenan. Las monedas de la carretera se guardan para el garaje."]]);}},
+{t:"Modos",d:"",
+ a:function(){return tarjetas([["🗺️ Circuitos","Tres vueltas contra siete rivales. Termina en el podio para abrir el siguiente circuito."],
+   ["⏱️ Contrarreloj","Corres solo contra tu fantasma: el auto azul transparente repite tu mejor vuelta."],
+   ["📅 Circuito del día","Uno nuevo cada día, igual para todo el mundo. Comparte tu tiempo."],
+   ["🧒 Para peques","En Ajustes: dificultad Paseo (rivales tranquilos), asistencia para no salirse y aceleración automática."]]);}},
+{t:"Garaje",d:"Con las monedas compras autos (cada uno con su velocidad, aceleración y manejo), pinturas, luces de neón y mejoras de motor, nitro y agarre. Tu progreso queda en el teléfono y, si inicias sesión, también en tu cuenta.",
+ a:function(){return ico("🔧");}}
+];
+GUIAS.rescate=[
+{t:"Rescate Peludo",d:"Recorre laberintos para liberar mascotas perdidas sin que te vean los atrapabots y llévalas a la salida. Luego viven en tu Jardín Refugio, donde las alimentas, juegas con ellas y decoras. Sin vidas ni reloj: si te atrapan, vuelves a la entrada.",
+ a:function(){return ico("🐾");}},
+{t:"En el laberinto",d:"",
+ a:function(){return pasos([["Muévete","Desliza el dedo hacia donde quieras ir, usa la cruceta (en Ajustes) o toca una casilla para ir sola hasta allí. En el ordenador, flechas o W A S D."],
+   ["Rescata","Pasa por la casilla de cada mascota y se pondrá en fila detrás de ti. Las jaulas con candado necesitan una llave 🔑."],
+   ["Atrapabots","Su linterna muestra hasta dónde ven. Si te ven, te persiguen (❗); si los pierdes, buscan un rato (❓). Escóndete en los arbustos: ahí no te ven."],
+   ["Silbato","Marea a los atrapabots cercanos unos segundos (Espacio en el teclado)."],
+   ["Estrellas","Rescata a todas y llega a la salida; menos sustos, más estrellas. Las golosinas dan huesos 🦴."]]);}},
+{t:"Jardín Refugio",d:"",
+ a:function(){return tarjetas([["🍽️ Comida","Llena el cuenco. Cada mascota tiene su comida favorita y con ella gana el doble."],
+   ["🎾 Pelota","Lánzala y verás quién corre a por ella."],
+   ["🤚 Mimos","Acaricia con el dedo. Al cuidarlas ganas corazones ❤️ y amistad."],
+   ["🌸 Decorar","Flores, camitas, casitas, fuentes… con corazones."],
+   ["📖 Álbum","Diez especies, algunas raras y con brillo ✨. Con cinco corazones de amistad puedes buscarles una familia."]]);}},
+{t:"Hambre y sueño",d:"Las mascotas se van quedando con hambre y con ganas de mimos poco a poco, pero nunca se ponen malas ni se van. De noche (según tu reloj) duermen: no las despiertes mucho.",
+ a:function(){return ico("🌙");}}
+];
 function seccion(){var m=document.body.getAttribute("data-mode")||"";return GUIAS[m]?m:null;}
 function guia(detallada){var g=seccion(); if(g)return GUIAS[g]; return enSudoku()?SUDOKU:(detallada?TECNICA:SIMPLE);}
 function liga(sel,cual){
